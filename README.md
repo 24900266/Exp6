@@ -1,4 +1,6 @@
 # Exp - 6 STUDENT ONLINE EXAM REGISTRATION SYSTEM
+## Name           : Preetha K
+## Register number: 212224100044
 
 # AIM:
 To develop the Student Online Exam Registration System using Star UML tool.
